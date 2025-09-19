@@ -9,8 +9,8 @@ import java.util.Objects;
  */
 public class IPod extends IDevice {
 
-    private int numberOfSongsStored;
-    private double maximumVolumeInDecibels;
+    private final int numberOfSongsStored;
+    private final double maximumVolumeInDecibels;
 
     /**
      * Constructor for Ipod.
@@ -40,22 +40,11 @@ public class IPod extends IDevice {
         return maximumVolumeInDecibels;
     }
 
-    /**
-     * Sets the number of songs stored.
-     * @param numberOfSongsStored the number of songs stored
-     */
-    public void setNumberOfSongsStored(final int numberOfSongsStored) {
-        this.numberOfSongsStored = numberOfSongsStored;
-    }
 
     /**
-     * Sets the maximum volume in decibels.
-     * @param maximumVolumeInDecibels the maximum volume in decibels
+     * Gets the purpose of the Ipod.
+     * @return the purpose of the Ipod
      */
-    public void setMaximumVolumeInDecibels(final double maximumVolumeInDecibels) {
-        this.maximumVolumeInDecibels = maximumVolumeInDecibels;
-    }
-
     @Override
     public String getPurpose() {
         return "the purpose of this iDevice is \"" + super.getPurpose() + "\"";

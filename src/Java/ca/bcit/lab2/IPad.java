@@ -9,8 +9,8 @@ import java.util.Objects;
  */
 public class IPad extends IDevice {
 
-    private boolean hasACase;
-    private String operatingSystemVersion;
+    private final boolean hasACase;
+    private final String operatingSystemVersion;
 
 
     /**
@@ -34,27 +34,11 @@ public class IPad extends IDevice {
     }
 
     /**
-     * Sets whether the Ipad has a protective case.
-     * @param hasACase true if the Ipad has a case, false otherwise
-     */
-    public void setHasACase(boolean hasACase) {
-        this.hasACase = hasACase;
-    }
-
-    /**
      * Gets the version of the operating system installed on the Ipad.
      * @return the operating system version
      */
     public String getOperatingSystemVersion() {
         return operatingSystemVersion;
-    }
-
-    /**
-     * Sets the version of the operating system installed on the Ipad.
-     * @param operatingSystemVersion the operating system version
-     */
-    public void setOperatingSystemVersion(String operatingSystemVersion) {
-        this.operatingSystemVersion = operatingSystemVersion;
     }
 
     /**

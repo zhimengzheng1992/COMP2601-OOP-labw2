@@ -9,8 +9,8 @@ import java.util.Objects;
  */
 public class IPhoneSeven extends IPhone {
 
-    private boolean highResolutionCamera;
-    private int gigabytesOfMemory;
+    private final boolean highResolutionCamera;
+    private final int gigabytesOfMemory;
 
     /**
      * Constructor for IphoneSeven.
@@ -45,22 +45,10 @@ public class IPhoneSeven extends IPhone {
         return gigabytesOfMemory;
     }
 
-    /**
-     * Sets whether the IphoneSeven has a high-resolution camera.
-     * @param highResolutionCamera  true if the IphoneSeven has a high-resolution camera, false otherwise
-     */
-    public void setHighResolutionCamera(final boolean highResolutionCamera) {
-        this.highResolutionCamera = highResolutionCamera;
-    }
 
     /**
-     * Sets the amount of memory in gigabytes.
-     * @param gigabytesOfMemory the amount of memory in gigabytes
+     * Prints the details of the IphoneSeven, including inherited details from IPhone.
      */
-    public void setGigabytesOfMemory(final int gigabytesOfMemory) {
-        this.gigabytesOfMemory = gigabytesOfMemory;
-    }
-
     @Override
     public void printDetails() {
         super.printDetails();
